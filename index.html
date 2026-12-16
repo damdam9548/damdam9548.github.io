@@ -2515,8 +2515,8 @@
         body: googleFormData
       }).catch(() => {});
 
-      // 2. 지메일(jisupark00717@gmail.com) 즉시 알림 전송
-      fetch('https://formsubmit.co/ajax/jisupark00717@gmail.com', {
+      // 2. 대표 지메일 즉시 알림 전송 (FormSubmit 난수 엔드포인트)
+      fetch('https://formsubmit.co/ajax/cdb645694c270229e6df33152d002e44', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify({
