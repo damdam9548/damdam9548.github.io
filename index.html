@@ -1627,6 +1627,23 @@
       text-decoration: none;
       white-space: nowrap;
     }
+
+    /* 지역별 시공 사례 링크 (cases/) */
+    .cases-links { max-width: 900px; margin: 28px auto 0; }
+    .cases-links-title { text-align: center; font-size: 15px; font-weight: 800; color: var(--primary); margin-bottom: 12px; }
+    .cases-links-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .cases-link { display: block; background: var(--bg-white); border: 1px solid var(--border-color); border-radius: 10px; padding: 13px 12px; text-align: center; box-shadow: var(--shadow-sm); }
+    .cases-link:hover { border-color: rgba(156,130,102,0.45); }
+    .cases-link strong { display: block; font-size: 13px; font-weight: 800; color: var(--primary); margin-bottom: 3px; word-break: keep-all; }
+    .cases-link span { display: block; font-size: 11.5px; color: var(--text-muted); line-height: 1.45; }
+    .cases-links-more { text-align: center; margin-top: 12px; font-size: 13px; font-weight: 700; }
+    .cases-links-more a { color: var(--accent); }
+    @media (max-width: 768px) {
+      .cases-links { margin-top: 20px; }
+      .cases-links-grid { grid-template-columns: repeat(2, 1fr); }
+      .cases-link strong { font-size: 12px; }
+      .cases-link span { font-size: 11px; }
+    }
   </style>
 </head>
 <body>
@@ -1994,6 +2011,17 @@
       <p class="area-more">
         시그니엘 · 서울시 교통회관 · 청담동 피부과·클리닉<br>전시장 · 모델하우스 등 대규모 시공 이력을 바탕으로<br>현장별 견적을 드립니다.
       </p>
+
+      <div class="cases-links">
+        <p class="cases-links-title">지역별 시공 사례 보기</p>
+        <div class="cases-links-grid">
+          <a href="/cases/songpa-ogeum.html" class="cases-link"><strong>송파 오금동·문정동</strong><span>가정용 커튼·블라인드 시공 사례</span></a>
+          <a href="/cases/gangdong-hanam-misa.html" class="cases-link"><strong>강동·하남 미사·남양주</strong><span>아파트 맞춤 커튼·블라인드 안내</span></a>
+          <a href="/cases/pangyo-daejangdong.html" class="cases-link"><strong>판교 대장동</strong><span>신혼집 입주 커튼 시공 사례</span></a>
+          <a href="/cases/b2b-office-clinic.html" class="cases-link"><strong>병원·사무실 B2B</strong><span>방염·전동 블라인드 시공 사례</span></a>
+        </div>
+        <p class="cases-links-more"><a href="/cases/">전체 시공 사례 보기 →</a></p>
+      </div>
     </div>
   </section>
 
